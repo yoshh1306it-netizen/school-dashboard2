@@ -1,0 +1,89 @@
+/* ===== リセット ===== */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: "Noto Sans JP", system-ui, sans-serif;
+}
+
+body {
+  background: #f4f6fb;
+  color: #222;
+  min-height: 100vh;
+}
+
+/* ===== ヘッダー ===== */
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 14px 18px;
+  background: #ffffff;
+  border-bottom: 1px solid #ddd;
+}
+
+.header h1 {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 1.2rem;
+}
+
+.header a {
+  text-decoration: none;
+  color: #3b6cff;
+  font-size: 0.9rem;
+}
+
+/* ===== 共通カード ===== */
+.card {
+  background: #ffffff;
+  border-radius: 14px;
+  padding: 16px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+}
+
+.card h2 {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 1rem;
+  margin-bottom: 12px;
+}
+
+.card h2 .material-symbols-outlined {
+  font-size: 1.2rem;
+  color: #3b6cff;
+}
+
+/* ===== ボタン・入力 ===== */
+button {
+  background: #3b6cff;
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  padding: 8px 14px;
+  cursor: pointer;
+}
+
+button:hover {
+  opacity: 0.9;
+}
+
+input, select {
+  width: 100%;
+  padding: 8px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  margin-top: 6px;
+  margin-bottom: 12px;
+}
+
+/* ===== ユーティリティ ===== */
+.alert {
+  background: #fff3e0;
+}
+
+.hidden {
+  display: none;
+}

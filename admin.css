@@ -1,0 +1,100 @@
+/* ===== 管理者画面全体 ===== */
+.admin {
+  padding: 16px;
+  display: grid;
+  gap: 16px;
+}
+
+/* ===== ロック画面 ===== */
+#lockArea {
+  max-width: 360px;
+  margin: 60px auto;
+  text-align: center;
+}
+
+#lockArea h2 {
+  margin-bottom: 12px;
+}
+
+#lockArea input {
+  text-align: center;
+  font-size: 1.1rem;
+}
+
+#lockError {
+  margin-top: 8px;
+  color: #e53935;
+  font-size: 0.85rem;
+}
+
+/* ===== 管理者設定エリア ===== */
+#adminArea {
+  display: grid;
+  gap: 24px;
+}
+
+/* ===== 授業開始時刻 ===== */
+#timeSettings {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
+  gap: 12px;
+}
+
+#timeSettings label {
+  font-size: 0.9rem;
+}
+
+/* ===== 時間割設定 ===== */
+.timetable {
+  display: grid;
+  gap: 12px;
+}
+
+.timetable select {
+  max-width: 140px;
+}
+
+#subjects {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
+  gap: 10px;
+}
+
+#subjects input {
+  text-align: center;
+}
+
+/* ===== 定期テスト ===== */
+#tests {
+  display: grid;
+  gap: 10px;
+}
+
+#tests ul {
+  list-style: none;
+  padding-left: 0;
+}
+
+#tests li {
+  background: #f4f6fb;
+  padding: 8px 10px;
+  border-radius: 8px;
+  font-size: 0.9rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+#tests li button {
+  background: #e53935;
+  padding: 4px 8px;
+  font-size: 0.8rem;
+}
+
+/* ===== 保存ボタン ===== */
+#saveAdmin {
+  margin-top: 10px;
+  width: 100%;
+  font-size: 1rem;
+  padding: 10px;
+}

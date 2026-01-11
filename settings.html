@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8" />
+  <title>設定 | School Dashboard</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/settings.css">
+</head>
+
+<body>
+  <header class="header">
+    <h1>
+      <span class="material-symbols-outlined">settings</span>
+      設定
+    </h1>
+    <a href="index.html">← 戻る</a>
+  </header>
+
+  <main class="settings">
+
+    <!-- 生徒設定 -->
+    <section class="card">
+      <h2>
+        <span class="material-symbols-outlined">person</span>
+        生徒設定
+      </h2>
+
+      <label>
+        クラス
+        <select id="studentClass">
+          <option value="21HR">21HR</option>
+          <option value="22HR">22HR</option>
+          <option value="23HR">23HR</option>
+          <option value="24HR">24HR</option>
+          <option value="25HR">25HR</option>
+          <option value="26HR">26HR</option>
+          <option value="27HR">27HR</option>
+          <option value="28HR">28HR</option>
+        </select>
+      </label>
+
+      <label>
+        Googleカレンダー iCal URL
+        <input type="text" id="icalUrl" placeholder="https://calendar.google.com/calendar/ical/...">
+      </label>
+
+      <button id="saveStudent">保存</button>
+    </section>
+
+    <!-- 管理者設定 -->
+    <section class="card admin">
+      <h2>
+        <span class="material-symbols-outlined">lock</span>
+        管理者設定
+      </h2>
+
+      <div id="adminLock">
+        <input type="password" id="adminPin" placeholder="暗証番号">
+        <button id="unlockAdmin">解除</button>
+      </div>
+
+      <div id="adminArea" hidden>
+        <p>※授業時間・時間割・テスト日程はここで設定</p>
+        <a href="admin.html">管理者詳細画面へ</a>
+      </div>
+    </section>
+
+  </main>
+
+  <script src="js/storage.js"></script>
+  <script src="js/settings.js"></script>
+</body>
+</html>

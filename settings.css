@@ -1,0 +1,56 @@
+/* ===== 設定画面全体 ===== */
+.settings {
+  padding: 16px;
+  display: grid;
+  gap: 16px;
+}
+
+/* ===== セクション見た目 ===== */
+.settings .card {
+  max-width: 520px;
+  margin: 0 auto;
+}
+
+/* ===== ラベル ===== */
+.settings label {
+  display: block;
+  font-size: 0.9rem;
+  margin-bottom: 6px;
+}
+
+/* ===== 入力欄 ===== */
+.settings input,
+.settings select {
+  font-size: 0.95rem;
+}
+
+/* ===== 保存ボタン ===== */
+#saveStudent {
+  width: 100%;
+  margin-top: 12px;
+  font-size: 1rem;
+  padding: 10px;
+}
+
+/* ===== 管理者エリア ===== */
+.admin {
+  background: #f9fafc;
+  border: 1px dashed #ccc;
+}
+
+#adminLock {
+  display: flex;
+  gap: 8px;
+}
+
+#adminLock input {
+  flex: 1;
+}
+
+#adminArea a {
+  display: inline-block;
+  margin-top: 10px;
+  text-decoration: none;
+  color: #3b6cff;
+  font-size: 0.9rem;
+}

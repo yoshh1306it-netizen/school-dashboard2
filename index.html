@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8" />
+  <title>School Dashboard</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <!-- アイコン（Material Symbols） -->
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet" />
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="css/base.css" />
+  <link rel="stylesheet" href="css/dashboard.css" />
+</head>
+
+<body>
+  <!-- ヘッダー -->
+  <header class="header">
+    <div class="title">
+      <span class="material-symbols-outlined">school</span>
+      <h1>School Dashboard</h1>
+    </div>
+
+    <div class="header-controls">
+      <select id="classSelect">
+        <option value="21HR">21HR</option>
+        <option value="22HR">22HR</option>
+        <option value="23HR">23HR</option>
+        <option value="24HR">24HR</option>
+        <option value="25HR">25HR</option>
+        <option value="26HR">26HR</option>
+        <option value="27HR">27HR</option>
+        <option value="28HR">28HR</option>
+      </select>
+
+      <button id="adminButton">
+        <span class="material-symbols-outlined">lock</span>
+        管理者画面
+      </button>
+    </div>
+  </header>
+
+  <!-- メイン -->
+  <main class="grid">
+    <!-- 現在時刻 -->
+    <section class="card" id="clockWidget">
+      <h2>
+        <span class="material-symbols-outlined">schedule</span>
+        現在時刻
+      </h2>
+      <div class="clock-time" id="currentTime">--:--:--</div>
+      <div class="clock-date" id="currentDate"></div>
+    </section>
+
+    <!-- 次の授業 -->
+    <section class="card" id="nextClassWidget">
+      <h2>
+        <span class="material-symbols-outlined">menu_book</span>
+        次の授業
+      </h2>
+      <p id="nextClass">読み込み中...</p>
+    </section>
+
+    <!-- 今日の時間割 -->
+    <section class="card" id="todayScheduleWidget">
+      <h2>
+        <span class="material-symbols-outlined">calendar_today</span>
+        今日の時間割
+      </h2>
+      <ul id="todaySchedule"></ul>
+    </section>
+
+    <!-- 次のテスト -->
+    <section class="card alert" id="testWidget">
+      <h2>
+        <span class="material-symbols-outlined">timer</span>
+        次のテストまで
+      </h2>
+      <p id="testCountdown">予定されているテストはありません</p>
+    </section>
+
+    <!-- ToDo -->
+    <section class="card" id="todoWidget">
+      <h2>
+        <span class="material-symbols-outlined">checklist</span>
+        ToDoリスト
+      </h2>
+
+      <div class="todo-input">
+        <input type="text" id="todoInput" placeholder="新しいタスクを追加" />
+        <button id="addTodo">+</button>
+      </div>
+
+      <progress id="todoProgress" value="0" max="100"></progress>
+      <ul id="todoList"></ul>
+    </section>
+
+    <!-- 個人スケジュール -->
+    <section class="card" id="personalScheduleWidget">
+      <h2>
+        <span class="material-symbols-outlined">event</span>
+        個人スケジュール
+      </h2>
+      <div id="personalSchedule">予定はありません</div>
+    </section>
+  </main>
+
+  <!-- JS -->
+  <script src="js/storage.js"></script>
+  <script src="js/clock.js"></script>
+  <script src="js/class.js"></script>
+  <script src="js/schedule.js"></script>
+  <script src="js/test.js"></script>
+  <script src="js/todo.js"></script>
+  <script src="js/ical.js"></script>
+</body>
+</html>

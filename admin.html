@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <title>管理者画面 | School Dashboard</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/admin.css">
+</head>
+
+<body>
+  <header class="header">
+    <h1>
+      <span class="material-symbols-outlined">admin_panel_settings</span>
+      管理者画面
+    </h1>
+    <a href="index.html">← 戻る</a>
+  </header>
+
+  <!-- ロック画面 -->
+  <main class="admin">
+    <section class="card" id="lockArea">
+      <h2>認証</h2>
+      <input type="password" id="adminPin" placeholder="暗証番号">
+      <button id="unlock">解除</button>
+      <p id="lockError"></p>
+    </section>
+
+    <!-- 管理者設定 -->
+    <section class="card" id="adminArea" hidden>
+      <!-- 授業開始時刻 -->
+      <h2>
+        <span class="material-symbols-outlined">schedule</span>
+        授業開始時刻
+      </h2>
+
+      <div id="timeSettings">
+        <label>1限 <input type="time" data-period="1"></label>
+        <label>2限 <input type="time" data-period="2"></label>
+        <label>3限 <input type="time" data-period="3"></label>
+        <label>4限 <input type="time" data-period="4"></label>
+        <label>5限 <input type="time" data-period="5"></label>
+        <label>6限 <input type="time" data-period="6"></label>
+        <label>7限 <input type="time" data-period="7"></label>
+      </div>
+
+      <!-- 時間割 -->
+      <h2>
+        <span class="material-symbols-outlined">table_chart</span>
+        時間割
+      </h2>
+
+      <div class="timetable">
+        <select id="classSelect">
+          <option>21HR</option><option>22HR</option><option>23HR</option>
+          <option>24HR</option><option>25HR</option><option>26HR</option>
+          <option>27HR</option><option>28HR</option>
+        </select>
+
+        <div id="subjects">
+          <!-- JSで7科目生成 -->
+        </div>
+      </div>
+
+      <!-- 定期テスト -->
+      <h2>
+        <span class="material-symbols-outlined">timer</span>
+        定期テスト
+      </h2>
+
+      <div id="tests">
+        <input type="text" placeholder="テスト名">
+        <input type="datetime-local">
+        <button id="addTest">追加</button>
+        <ul id="testList"></ul>
+      </div>
+
+      <button id="saveAdmin">すべて保存</button>
+    </section>
+  </main>
+
+  <script src="js/storage.js"></script>
+  <script src="js/admin.js"></script>
+</body>
+</html>
